@@ -1,0 +1,4 @@
+mcp==1.28.1
+ddgs==9.14.4
+beautifulsoup4==4.15.0
+requests==2.34.2
